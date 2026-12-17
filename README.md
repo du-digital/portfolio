@@ -1,7 +1,7 @@
 # Darika Urgazieva · UX portfolio
 
-A one-page portfolio website. It has a hero with a sketch-to-final drag comparison, nine case studies shown as book covers that open in a popup, an About section, and a contact section.
+Hi! I’m Darika, a product designer based in Chicago. My ideal work setup? A berry matcha, Figma on one screen, and Spotify on the other.
 
-The site is plain HTML, CSS and JavaScript. It uses no libraries, no build step and no outside services, so it runs on GitHub Pages exactly as it is.
+I enjoy the entire design process, from talking to users and figuring out what they actually need to designing and prototyping in Figma. If a feature needs more than a Figma prototype, I bring it to life with HTML, CSS, and JavaScript.
 
-
+I also like keeping things organized and documenting my design decisions
