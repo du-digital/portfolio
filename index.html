@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Darika Urgazieva · Product designer and UX researcher</title>
+  <meta name="description" content="Portfolio of Darika Urgazieva, a product designer and UX researcher in Chicago. Nine case studies from user research to polished UI, designed for people of every language, culture and ability.">
+  <meta name="author" content="Darika Urgazieva">
+  <meta name="theme-color" content="#1e1f24">
+
+  <!-- Social sharing preview -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Darika Urgazieva · Product designer and UX researcher">
+  <meta property="og:description" content="Nine products designed end to end, from user research to polished UI in Figma.">
+  <meta property="og:image" content="media/images/visit-prep-web-start.webp">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="media/icons/favicon.svg" type="image/svg+xml">
+
+  <!-- Fonts are stored locally in media/fonts; preload the two used above the fold -->
+  <link rel="preload" href="media/fonts/unbounded-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="media/fonts/onest-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+
+  <link rel="stylesheet" href="css/styles.css">
+
+  <!-- Structured data so search engines know who this site is about -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Darika Urgazieva",
+    "jobTitle": "Product designer and UX researcher",
+    "email": "mailto:darikau@bu.edu",
+    "address": { "@type": "PostalAddress", "addressLocality": "Chicago", "addressRegion": "IL" },
+    "alumniOf": ["Boston University", "University of Central Asia"],
+    "knowsLanguage": ["Kyrgyz", "Russian", "English"]
+  }
+  </script>
+
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+
+  <a class="skip-link" href="#work">Skip to the case studies</a>
+
+  <!-- - HEADER / NAVIGATION: start - -->
+  <nav class="site-nav" aria-label="Main">
+    <div class="wrap">
+      <a class="site-nav__name" href="#top">Darika Urgazieva</a>
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <!-- CV link: replace the Google Drive URL to point to a new CV -->
+      <a href="https://drive.google.com/file/d/1MxgLFMq-gK94610SmDDQ5vonuAnfopq2/view?usp=sharing" target="_blank" rel="noopener">CV <span aria-hidden="true">↗</span><span class="visually-hidden">(opens in a new tab)</span></a>
+    </div>
+  </nav>
+  <!-- - HEADER / NAVIGATION: end - -->
+
+  <main id="main">
+
+    <!-- - HERO: start - -->
+    <header class="hero" id="top">
+      <div class="wrap hero__inner">
+
+        <!-- Hero text (left column) -->
+        <div class="hero__text">
+          <p class="hello" aria-label="Hello in Kyrgyz, Russian, Spanish and English">
+            <span aria-hidden="true">
+              <i lang="ky">Саламатсызбы —</i>
+              <i lang="ru">Здравствуйте —</i>
+              <i lang="es">Hola —</i>
+              <i>Hello —</i>
+            </span>
+          </p>
+          <h1 class="hero__title">I design for people who never read the manual.</h1>
+          <p class="hero__lede">I'm Darika, a product designer in Chicago. Give me a matcha with berries, Figma on one screen and Spotify on the other, and I'll take a product from user research to polished UI in Figma. When a complex feature needs a live demo, I code it in HTML, CSS and JavaScript. And I document every decision for the developers and product teams I work with.</p>
+          <div class="cta">
+            <a class="btn btn--gradient" href="#work">See the case studies <span aria-hidden="true">↓</span></a>
+            <a class="btn btn--ghost-dark" href="#about">About me</a>
+          </div>
+        </div>
+
+        <!-- Sketch-to-final drag comparison (right column) -->
+        <div class="hero__compare" id="compareWrap">
+          <div class="compare" id="compare">
+            <div class="compare__layer compare__layer--sketch">
+              <img class="compare__img" src="media/images/hero-sketch-paper-wireframe.webp" width="440" height="680"
+                   alt="Hand-drawn wireframe of a statistics screen with earnings and expenses, a monthly bar chart and a transactions list" draggable="false">
+            </div>
+            <div class="compare__layer compare__layer--final">
+              <img class="compare__img" src="media/images/hero-final-statistics-screen.webp" width="440" height="680"
+                   alt="Finished statistics screen on a phone: earnings and spending totals, a bar chart from July to December and the biggest purchases" draggable="false">
+            </div>
+            <input class="compare__range" type="range" min="0" max="100" value="50" id="compareRange"
+                   aria-label="Slide between the paper sketch and the finished design">
+            <div class="compare__handle" aria-hidden="true"><span>◀ sketch · final ▶</span></div>
+            <div class="compare__tags" aria-hidden="true"><span>Sketch</span><span>Final design</span></div>
+          </div>
+          <p class="compare__caption">Drag to see one screen go from a paper sketch to the finished design.</p>
+        </div>
+
+      </div>
+    </header>
+    <!-- - HERO: end - -->
+
+
+    <!-- - SELECTED WORK (book covers): start - -->
+    <!-- The book covers are built by js/script.js from the PROJECTS list. Edit project text there. -->
+    <section class="section work" id="work" aria-labelledby="workTitle">
+      <div class="wrap">
+        <div class="section__intro">
+          <h2 class="gradient-text gradient-text--deep" id="workTitle">Selected work</h2>
+          <p>Nine products, each designed end to end: what the people using it need, what could go wrong, and every screen, state and confirmation in a clickable Figma prototype. Pick one to open its full case study.</p>
+        </div>
+        <ul class="books" id="bookList">
+          <!-- Filled by js/script.js -->
+        </ul>
+        <noscript><p>Turn on JavaScript to open the case studies.</p></noscript>
+      </div>
+    </section>
+    <!-- - SELECTED WORK: end - -->
+
+
+    <!-- - ABOUT: start - -->
+    <section class="section about" id="about" aria-labelledby="aboutTitle">
+      <div class="wrap">
+        <div class="about__grid">
+
+          <!-- About text -->
+          <div class="about__text">
+            <h2 class="gradient-text" id="aboutTitle">About me</h2>
+            <p>I grew up in rural Kyrgyzstan. I was the first in my family to learn English, and the first to earn a master's degree abroad. That gave me my mission: to design products everyone can use, whatever their language, culture or ability. Diversity and inclusion matter to me in every project, so I design for people reading in their second or third language and for people who don't trust a screen yet.</p>
+            <p>I've done research and design together in two full-time roles. At Coca-Cola Bishkek Bottlers, I conducted market research across 16,000+ sales points and created digital/print ads and in-store placement materials for a market of 6M+ consumers. At The Vyater Group, I lead UX research on 20 client projects and turn the findings into design changes that raised lead generation by 15–25%.</p>
+            <p>Now I'm ready to take that to the next step: a UX/UI design role where research and design happen together, on a team building products for people who usually get left out.</p>
+            <div class="cta">
+              <a class="btn btn--gradient" href="https://drive.google.com/file/d/1MxgLFMq-gK94610SmDDQ5vonuAnfopq2/view?usp=sharing" target="_blank" rel="noopener">View full experience <span aria-hidden="true">→</span><span class="visually-hidden">(opens CV in a new tab)</span></a>
+            </div>
+          </div>
+
+          <!-- Quick facts -->
+          <dl class="facts">
+            <div><dt>Now</dt><dd>UX researcher, The Vyater Group</dd></div>
+            <div><dt>Education</dt><dd>MS Emerging Media Studies, Boston University · BA Media &amp; Communications, University of Central Asia (Most Outstanding Graduate, 2023)</dd></div>
+            <div><dt>Languages</dt><dd>Kyrgyz, Russian, English</dd></div>
+            <div><dt>Tools</dt><dd>Figma, FigJam, Miro, Adobe Creative Suite, R, GA4, WordPress, HTML, CSS, JavaScript, Asana, Trello</dd></div>
+            <div><dt>Methods</dt><dd>User interviews, usability testing, surveys, card sorting, journey mapping, heuristic evaluation, affinity mapping, A/B testing</dd></div>
+            <div><dt>Based in</dt><dd>Chicago</dd></div>
+          </dl>
+        </div>
+
+        <!-- How I work: six numbered steps (numbers are added by CSS) -->
+        <h3 class="how__title">How I work</h3>
+        <ol class="how" id="howSteps">
+          <li><h4>Discover</h4><ul><li>User interviews, in the user's own language when I can</li><li>Surveys to check patterns at scale</li><li>Competitive analysis</li></ul></li>
+          <li><h4>Define</h4><ul><li>Affinity mapping to group findings</li><li>Personas and journey maps</li><li>Behavior data analyzed in R and GA4</li><li>One clear problem statement</li></ul></li>
+          <li><h4>Ideate</h4><ul><li>Information architecture that matches how users think</li><li>User flows for each key task</li><li>Wireframes in FigJam and Figma</li></ul></li>
+          <li><h4>Design</h4><ul><li>High-fidelity UI in Figma</li><li>A reusable design system</li><li>Every state: empty, loading, error, done</li><li>Accessible to WCAG 2.2 AA</li></ul></li>
+          <li><h4>Prototype &amp; build</h4><ul><li>Clickable Figma prototypes for testing</li><li>HTML, CSS and JavaScript for real interactivity when needed</li></ul></li>
+          <li><h4>Test &amp; iterate</h4><ul><li>Usability testing with real users</li><li>A/B tests and analytics after launch</li><li>Findings fed into the next version</li></ul></li>
+        </ol>
+      </div>
+    </section>
+    <!-- - ABOUT: end - -->
+
+
+    <!-- - CONTACT: start - -->
+    <section class="section contact" id="contact" aria-labelledby="contactTitle">
+      <div class="wrap">
+        <h2 class="gradient-text gradient-text--deep" id="contactTitle">Let's make something people can use.</h2>
+        <p>I'm open to UX research and product design roles, and to research collaborations on multilingual and health products.</p>
+        <div class="cta cta--center">
+          <a class="btn btn--gradient" href="mailto:darikau@bu.edu">darikau@bu.edu</a>
+          <a class="btn btn--ghost-light" href="#work">Back to the work</a>
+        </div>
+      </div>
+    </section>
+    <!-- - CONTACT: end - -->
+
+  </main>
+
+
+  <!-- - FOOTER: start - -->
+  <footer class="site-footer">
+    <p>Darika Urgazieva · Brands, products and data in these prototypes are fictional.</p>
+  </footer>
+  <!-- - FOOTER: end - -->
+
+
+  <!-- - CASE STUDY POPUP: start - -->
+  <!-- One dialog is reused for every case study. js/script.js fills #caseBody when a book is clicked. -->
+  <dialog class="case-dialog" id="caseDialog" aria-labelledby="caseTitle">
+    <button class="case-dialog__close" type="button" aria-label="Close case study">×</button>
+    <div id="caseBody"></div>
+  </dialog>
+  <!-- - CASE STUDY POPUP: end - -->
+
+</body>
+</html>
